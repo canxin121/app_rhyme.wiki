@@ -1,1 +1,1 @@
-Welcome to the app_rhyme wiki!
+AppRhyme Wiki
